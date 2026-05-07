@@ -1,0 +1,804 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "type": "income",
+      "category": "급여",
+      "description": "월급",
+      "amount": 850000,
+      "date": "2025-02-18"
+    },
+    {
+      "id": 2,
+      "type": "expense",
+      "category": "교통",
+      "description": "택시",
+      "amount": 147000,
+      "date": "2025-02-12"
+    },
+    {
+      "id": 3,
+      "type": "expense",
+      "category": "교통",
+      "description": "택시",
+      "amount": 142000,
+      "date": "2025-05-10"
+    },
+    {
+      "id": 4,
+      "type": "expense",
+      "category": "의료",
+      "description": "병원 진료",
+      "amount": 96000,
+      "date": "2025-03-15"
+    },
+    {
+      "id": 5,
+      "type": "income",
+      "category": "보너스",
+      "description": "성과급",
+      "amount": 1000000,
+      "date": "2025-01-09"
+    },
+    {
+      "id": 6,
+      "type": "expense",
+      "category": "의료",
+      "description": "건강검진",
+      "amount": 131000,
+      "date": "2025-02-23"
+    },
+    {
+      "id": 7,
+      "type": "income",
+      "category": "급여",
+      "description": "월급",
+      "amount": 3380000,
+      "date": "2025-03-25"
+    },
+    {
+      "id": 8,
+      "type": "income",
+      "category": "용돈",
+      "description": "부모님 용돈",
+      "amount": 2810000,
+      "date": "2025-05-19"
+    },
+    {
+      "id": 9,
+      "type": "expense",
+      "category": "교육",
+      "description": "책",
+      "amount": 12000,
+      "date": "2025-04-28"
+    },
+    {
+      "id": 10,
+      "type": "expense",
+      "category": "주거",
+      "description": "관리비",
+      "amount": 96000,
+      "date": "2025-01-13"
+    },
+    {
+      "id": 11,
+      "type": "expense",
+      "category": "기타",
+      "description": "경조사",
+      "amount": 14000,
+      "date": "2025-02-09"
+    },
+    {
+      "id": 12,
+      "type": "expense",
+      "category": "교육",
+      "description": "온라인 강의",
+      "amount": 107000,
+      "date": "2025-02-22"
+    },
+    {
+      "id": 13,
+      "type": "income",
+      "category": "기타",
+      "description": "환급",
+      "amount": 1420000,
+      "date": "2025-06-02"
+    },
+    {
+      "id": 14,
+      "type": "expense",
+      "category": "교육",
+      "description": "책",
+      "amount": 91000,
+      "date": "2025-05-23"
+    },
+    {
+      "id": 15,
+      "type": "expense",
+      "category": "주거",
+      "description": "가스요금",
+      "amount": 67000,
+      "date": "2025-03-14"
+    },
+    {
+      "id": 16,
+      "type": "expense",
+      "category": "의료",
+      "description": "병원 진료",
+      "amount": 83000,
+      "date": "2025-02-11"
+    },
+    {
+      "id": 17,
+      "type": "expense",
+      "category": "문화",
+      "description": "도서",
+      "amount": 126000,
+      "date": "2025-06-16"
+    },
+    {
+      "id": 18,
+      "type": "income",
+      "category": "급여",
+      "description": "월급",
+      "amount": 1670000,
+      "date": "2025-04-05"
+    },
+    {
+      "id": 19,
+      "type": "income",
+      "category": "급여",
+      "description": "월급",
+      "amount": 1020000,
+      "date": "2025-04-15"
+    },
+    {
+      "id": 20,
+      "type": "expense",
+      "category": "의료",
+      "description": "병원 진료",
+      "amount": 45000,
+      "date": "2025-04-19"
+    },
+    {
+      "id": 21,
+      "type": "expense",
+      "category": "교육",
+      "description": "학원",
+      "amount": 133000,
+      "date": "2025-04-04"
+    },
+    {
+      "id": 22,
+      "type": "income",
+      "category": "보너스",
+      "description": "명절 보너스",
+      "amount": 1190000,
+      "date": "2025-05-02"
+    },
+    {
+      "id": 23,
+      "type": "expense",
+      "category": "문화",
+      "description": "게임",
+      "amount": 82000,
+      "date": "2025-06-05"
+    },
+    {
+      "id": 24,
+      "type": "expense",
+      "category": "주거",
+      "description": "월세",
+      "amount": 132000,
+      "date": "2025-06-13"
+    },
+    {
+      "id": 25,
+      "type": "expense",
+      "category": "식비",
+      "description": "커피",
+      "amount": 166000,
+      "date": "2025-01-25"
+    },
+    {
+      "id": 26,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "생활용품",
+      "amount": 21000,
+      "date": "2025-02-07"
+    },
+    {
+      "id": 27,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "전자제품",
+      "amount": 133000,
+      "date": "2025-06-12"
+    },
+    {
+      "id": 28,
+      "type": "expense",
+      "category": "문화",
+      "description": "게임",
+      "amount": 95000,
+      "date": "2025-03-02"
+    },
+    {
+      "id": 29,
+      "type": "expense",
+      "category": "주거",
+      "description": "수도요금",
+      "amount": 11000,
+      "date": "2025-05-19"
+    },
+    {
+      "id": 30,
+      "type": "expense",
+      "category": "의료",
+      "description": "약국",
+      "amount": 68000,
+      "date": "2025-01-10"
+    },
+    {
+      "id": 31,
+      "type": "expense",
+      "category": "주거",
+      "description": "월세",
+      "amount": 152000,
+      "date": "2025-01-08"
+    },
+    {
+      "id": 32,
+      "type": "expense",
+      "category": "교육",
+      "description": "학원",
+      "amount": 119000,
+      "date": "2025-02-05"
+    },
+    {
+      "id": 33,
+      "type": "expense",
+      "category": "의료",
+      "description": "건강검진",
+      "amount": 143000,
+      "date": "2025-03-17"
+    },
+    {
+      "id": 34,
+      "type": "income",
+      "category": "급여",
+      "description": "월급",
+      "amount": 1780000,
+      "date": "2025-03-05"
+    },
+    {
+      "id": 35,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "옷 구매",
+      "amount": 187000,
+      "date": "2025-04-15"
+    },
+    {
+      "id": 36,
+      "type": "expense",
+      "category": "식비",
+      "description": "점심 식사",
+      "amount": 48000,
+      "date": "2025-05-07"
+    },
+    {
+      "id": 37,
+      "type": "expense",
+      "category": "의료",
+      "description": "병원 진료",
+      "amount": 98000,
+      "date": "2025-06-04"
+    },
+    {
+      "id": 38,
+      "type": "expense",
+      "category": "교육",
+      "description": "학원",
+      "amount": 36000,
+      "date": "2025-05-25"
+    },
+    {
+      "id": 39,
+      "type": "expense",
+      "category": "교통",
+      "description": "택시",
+      "amount": 162000,
+      "date": "2025-05-16"
+    },
+    {
+      "id": 40,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "화장품",
+      "amount": 66000,
+      "date": "2025-02-15"
+    },
+    {
+      "id": 41,
+      "type": "income",
+      "category": "보너스",
+      "description": "성과급",
+      "amount": 1550000,
+      "date": "2025-02-18"
+    },
+    {
+      "id": 42,
+      "type": "income",
+      "category": "급여",
+      "description": "월급",
+      "amount": 2690000,
+      "date": "2025-01-10"
+    },
+    {
+      "id": 43,
+      "type": "expense",
+      "category": "교통",
+      "description": "지하철",
+      "amount": 198000,
+      "date": "2025-01-11"
+    },
+    {
+      "id": 44,
+      "type": "expense",
+      "category": "기타",
+      "description": "경조사",
+      "amount": 7000,
+      "date": "2025-03-15"
+    },
+    {
+      "id": 45,
+      "type": "income",
+      "category": "투자",
+      "description": "이자 수익",
+      "amount": 2500000,
+      "date": "2025-06-12"
+    },
+    {
+      "id": 46,
+      "type": "expense",
+      "category": "주거",
+      "description": "수도요금",
+      "amount": 155000,
+      "date": "2025-05-26"
+    },
+    {
+      "id": 47,
+      "type": "expense",
+      "category": "식비",
+      "description": "저녁 외식",
+      "amount": 194000,
+      "date": "2025-01-02"
+    },
+    {
+      "id": 48,
+      "type": "income",
+      "category": "용돈",
+      "description": "부모님 용돈",
+      "amount": 2580000,
+      "date": "2025-03-01"
+    },
+    {
+      "id": 49,
+      "type": "expense",
+      "category": "식비",
+      "description": "배달 주문",
+      "amount": 88000,
+      "date": "2025-01-28"
+    },
+    {
+      "id": 50,
+      "type": "expense",
+      "category": "주거",
+      "description": "전기요금",
+      "amount": 60000,
+      "date": "2025-05-05"
+    },
+    {
+      "id": 51,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "신발",
+      "amount": 112000,
+      "date": "2025-03-25"
+    },
+    {
+      "id": 52,
+      "type": "expense",
+      "category": "교육",
+      "description": "책",
+      "amount": 85000,
+      "date": "2025-05-16"
+    },
+    {
+      "id": 53,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "생활용품",
+      "amount": 65000,
+      "date": "2025-06-03"
+    },
+    {
+      "id": 54,
+      "type": "expense",
+      "category": "주거",
+      "description": "전기요금",
+      "amount": 8000,
+      "date": "2025-04-07"
+    },
+    {
+      "id": 55,
+      "type": "expense",
+      "category": "기타",
+      "description": "선물",
+      "amount": 58000,
+      "date": "2025-03-19"
+    },
+    {
+      "id": 56,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "생활용품",
+      "amount": 149000,
+      "date": "2025-06-28"
+    },
+    {
+      "id": 57,
+      "type": "expense",
+      "category": "기타",
+      "description": "선물",
+      "amount": 188000,
+      "date": "2025-01-16"
+    },
+    {
+      "id": 58,
+      "type": "expense",
+      "category": "기타",
+      "description": "경조사",
+      "amount": 117000,
+      "date": "2025-03-11"
+    },
+    {
+      "id": 59,
+      "type": "expense",
+      "category": "기타",
+      "description": "기부",
+      "amount": 111000,
+      "date": "2025-06-28"
+    },
+    {
+      "id": 60,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "화장품",
+      "amount": 50000,
+      "date": "2025-04-03"
+    },
+    {
+      "id": 61,
+      "type": "expense",
+      "category": "문화",
+      "description": "도서",
+      "amount": 21000,
+      "date": "2025-04-02"
+    },
+    {
+      "id": 62,
+      "type": "income",
+      "category": "투자",
+      "description": "이자 수익",
+      "amount": 3500000,
+      "date": "2025-02-10"
+    },
+    {
+      "id": 63,
+      "type": "expense",
+      "category": "교육",
+      "description": "책",
+      "amount": 147000,
+      "date": "2025-06-10"
+    },
+    {
+      "id": 64,
+      "type": "income",
+      "category": "보너스",
+      "description": "성과급",
+      "amount": 1330000,
+      "date": "2025-03-13"
+    },
+    {
+      "id": 65,
+      "type": "expense",
+      "category": "문화",
+      "description": "넷플릭스",
+      "amount": 78000,
+      "date": "2025-02-25"
+    },
+    {
+      "id": 66,
+      "type": "expense",
+      "category": "식비",
+      "description": "마트 장보기",
+      "amount": 135000,
+      "date": "2025-06-22"
+    },
+    {
+      "id": 67,
+      "type": "expense",
+      "category": "교통",
+      "description": "택시",
+      "amount": 145000,
+      "date": "2025-01-14"
+    },
+    {
+      "id": 68,
+      "type": "expense",
+      "category": "기타",
+      "description": "기부",
+      "amount": 104000,
+      "date": "2025-05-15"
+    },
+    {
+      "id": 69,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "생활용품",
+      "amount": 160000,
+      "date": "2025-05-05"
+    },
+    {
+      "id": 70,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "전자제품",
+      "amount": 48000,
+      "date": "2025-03-17"
+    },
+    {
+      "id": 71,
+      "type": "expense",
+      "category": "기타",
+      "description": "기부",
+      "amount": 89000,
+      "date": "2025-03-21"
+    },
+    {
+      "id": 72,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "생활용품",
+      "amount": 33000,
+      "date": "2025-01-23"
+    },
+    {
+      "id": 73,
+      "type": "expense",
+      "category": "식비",
+      "description": "마트 장보기",
+      "amount": 53000,
+      "date": "2025-03-27"
+    },
+    {
+      "id": 74,
+      "type": "expense",
+      "category": "문화",
+      "description": "게임",
+      "amount": 52000,
+      "date": "2025-02-12"
+    },
+    {
+      "id": 75,
+      "type": "expense",
+      "category": "기타",
+      "description": "선물",
+      "amount": 196000,
+      "date": "2025-02-16"
+    },
+    {
+      "id": 76,
+      "type": "expense",
+      "category": "교육",
+      "description": "책",
+      "amount": 175000,
+      "date": "2025-04-11"
+    },
+    {
+      "id": 77,
+      "type": "expense",
+      "category": "기타",
+      "description": "선물",
+      "amount": 198000,
+      "date": "2025-01-10"
+    },
+    {
+      "id": 78,
+      "type": "expense",
+      "category": "문화",
+      "description": "도서",
+      "amount": 139000,
+      "date": "2025-06-18"
+    },
+    {
+      "id": 79,
+      "type": "income",
+      "category": "용돈",
+      "description": "부모님 용돈",
+      "amount": 2410000,
+      "date": "2025-06-14"
+    },
+    {
+      "id": 80,
+      "type": "expense",
+      "category": "의료",
+      "description": "건강검진",
+      "amount": 78000,
+      "date": "2025-03-28"
+    },
+    {
+      "id": 81,
+      "type": "expense",
+      "category": "주거",
+      "description": "월세",
+      "amount": 184000,
+      "date": "2025-02-18"
+    },
+    {
+      "id": 82,
+      "type": "expense",
+      "category": "문화",
+      "description": "게임",
+      "amount": 3000,
+      "date": "2025-04-09"
+    },
+    {
+      "id": 83,
+      "type": "expense",
+      "category": "교통",
+      "description": "주유",
+      "amount": 50000,
+      "date": "2025-03-13"
+    },
+    {
+      "id": 84,
+      "type": "income",
+      "category": "기타",
+      "description": "중고거래",
+      "amount": 2930000,
+      "date": "2025-03-16"
+    },
+    {
+      "id": 85,
+      "type": "expense",
+      "category": "교통",
+      "description": "택시",
+      "amount": 72000,
+      "date": "2025-04-09"
+    },
+    {
+      "id": 86,
+      "type": "income",
+      "category": "보너스",
+      "description": "성과급",
+      "amount": 1400000,
+      "date": "2025-05-26"
+    },
+    {
+      "id": 87,
+      "type": "income",
+      "category": "용돈",
+      "description": "부모님 용돈",
+      "amount": 690000,
+      "date": "2025-06-06"
+    },
+    {
+      "id": 88,
+      "type": "income",
+      "category": "급여",
+      "description": "월급",
+      "amount": 2450000,
+      "date": "2025-06-04"
+    },
+    {
+      "id": 89,
+      "type": "income",
+      "category": "기타",
+      "description": "중고거래",
+      "amount": 1890000,
+      "date": "2025-01-03"
+    },
+    {
+      "id": 90,
+      "type": "expense",
+      "category": "교통",
+      "description": "주유",
+      "amount": 90000,
+      "date": "2025-02-17"
+    },
+    {
+      "id": 91,
+      "type": "expense",
+      "category": "기타",
+      "description": "기부",
+      "amount": 158000,
+      "date": "2025-02-12"
+    },
+    {
+      "id": 92,
+      "type": "expense",
+      "category": "식비",
+      "description": "점심 식사",
+      "amount": 101000,
+      "date": "2025-04-26"
+    },
+    {
+      "id": 93,
+      "type": "expense",
+      "category": "쇼핑",
+      "description": "전자제품",
+      "amount": 200000,
+      "date": "2025-04-10"
+    },
+    {
+      "id": 94,
+      "type": "expense",
+      "category": "교통",
+      "description": "택시",
+      "amount": 114000,
+      "date": "2025-02-15"
+    },
+    {
+      "id": 95,
+      "type": "income",
+      "category": "보너스",
+      "description": "성과급",
+      "amount": 1350000,
+      "date": "2025-02-21"
+    },
+    {
+      "id": 96,
+      "type": "expense",
+      "category": "식비",
+      "description": "커피",
+      "amount": 13000,
+      "date": "2025-02-11"
+    },
+    {
+      "id": 97,
+      "type": "expense",
+      "category": "식비",
+      "description": "점심 식사",
+      "amount": 137000,
+      "date": "2025-03-02"
+    },
+    {
+      "id": 98,
+      "type": "expense",
+      "category": "기타",
+      "description": "경조사",
+      "amount": 170000,
+      "date": "2025-05-01"
+    },
+    {
+      "id": 99,
+      "type": "expense",
+      "category": "식비",
+      "description": "배달 주문",
+      "amount": 177000,
+      "date": "2025-04-02"
+    },
+    {
+      "id": 100,
+      "type": "expense",
+      "category": "교통",
+      "description": "버스",
+      "amount": 17000,
+      "date": "2025-06-08"
+    }
+  ]
+}
